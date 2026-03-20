@@ -1,7 +1,6 @@
 
   # Smart Kitchen Dashboard UI
 
-  This is a code bundle for Smart Kitchen Dashboard UI. The original project is available at https://www.figma.com/design/etS77PGuWNMjvnShcaUikn/Smart-Kitchen-Dashboard-UI.
 
   ## Running the code
 
